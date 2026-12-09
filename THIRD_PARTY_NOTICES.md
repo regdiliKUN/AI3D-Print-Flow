@@ -33,5 +33,5 @@ downloaded from their official sources on first use; each keeps its own license.
 | CHITUBOX | https://www.chitubox.com/ | Proprietary freeware |
 
 If you use generated models commercially, check the license of every node pack,
-model and tool in your own chain. The MIT license of this wrapper does not grant
+model and tool in your own chain. The AGPL-3.0 license of this wrapper does not grant
 rights to third-party components.

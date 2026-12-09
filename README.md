@@ -579,7 +579,7 @@ runtime\node.exe scripts\smoke-test.mjs     安全头、上传、Range、静态�
 
 ## 11. 许可与致谢
 
-- 本包的控制台、脚本、文档：MIT，见 [LICENSE](LICENSE)。
+- 本包的控制台、脚本、文档：AGPL-3.0，见 [LICENSE](LICENSE)。
 - PixelArtistry 安装器与工作流：MIT，见 `vendor/pixelartistry/LICENSE`。
 - ComfyUI 官方工作流模板：MIT。
 - Node.js：MIT。
