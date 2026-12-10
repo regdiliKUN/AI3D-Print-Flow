@@ -1,3 +1,5 @@
+**简体中文** | [English](README.en.md) | [日本語](README.ja.md)
+
 # AI3D Print Flow
 
 把设计门外憨在 B 站搬运和讲解的 [《把AI生成的图片变成真实的3D打印模型！100%免费本地运行工作流分享》](https://www.bilibili.com/video/BV1vKng6rE3q/)里的流程，做成一个 **Windows 本地控制台 + 可一键启动的包**。
